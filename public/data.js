@@ -22,12 +22,12 @@
 
   /* ---------- källorna i nivå 3 ---------- */
   const KALLOR = {
-    rontgen: { namn: 'Röntgen',        mening: 'En röntgenbild tas på sjukhuset.',       jon: true },
-    radon:   { namn: 'Radon',          mening: 'Radongas samlas i en källare.',           jon: true },
+    rontgen: { namn: 'Röntgenstrålning', mening: 'En röntgenbild tas på sjukhuset.',       jon: true },
+    radon:   { namn: 'Strålningen från radon', mening: 'Radongas i en källare sänder ut strålning.',           jon: true },
     gamma:   { namn: 'Gammastrålning', mening: 'Gammastrålning kommer från berggrunden.', jon: true },
-    mobil:   { namn: 'Mobiltelefon',   mening: 'En mobiltelefon skickar radiovågor.',     jon: false },
-    mikro:   { namn: 'Mikrovågsugn',   mening: 'En mikrovågsugn värmer mat.',             jon: false },
-    radio:   { namn: 'Radio',          mening: 'En radio tar emot radiosignaler.',        jon: false }
+    mobil:   { namn: 'Strålningen från en mobiltelefon',   mening: 'En mobiltelefon skickar radiovågor.',     jon: false },
+    mikro:   { namn: 'Strålningen i en mikrovågsugn',  mening: 'En mikrovågsugn värmer mat.',             jon: false },
+    radio:   { namn: 'Radiovågor',        mening: 'En radio tar emot radiosignaler.',        jon: false }
   };
 
   const JONI = { j: 'Joniserande strålning', i: 'Icke-joniserande strålning' };
@@ -85,8 +85,8 @@
       return 'Rätt! Bly stoppar gammastrålning. Det är därför bly används som skydd vid röntgen.';
     }
     const k = KALLOR[u.kalla];
-    if (k.jon) return 'Rätt! ' + k.namn + ' är joniserande strålning. Den har så hög energi att den kan slå loss elektroner från atomer och skada celler. Man skyddar sig med skärm, avstånd och kort tid.';
-    return 'Rätt! ' + k.namn + ' är inte joniserande. Energin är för låg för att slå loss elektroner – den kan värma men inte skada arvsmassan.';
+    if (k.jon) return 'Rätt! ' + k.namn + ' är joniserande. Den har så hög energi att den kan slå loss elektroner från atomer och skada celler. Man skyddar sig med skärm, avstånd och kort tid.';
+    return 'Rätt! ' + k.namn + ' är inte joniserande. Energin är för låg för att slå loss elektroner – strålningen kan värma men inte skada arvsmassan.';
   }
 
   /* ---------- ledtrådarna vid fel svar ---------- */

@@ -22,15 +22,15 @@ window.__ROST = {
  "Vilken strålning stoppas av bly?": "f4a081a240",
  "Rätt! Bly stoppar gammastrålning. Det är därför bly används som skydd vid röntgen.": "86c3dc49d5",
  "En röntgenbild tas på sjukhuset. Är det joniserande strålning?": "585d7724fa",
- "Rätt! Röntgen är joniserande strålning. Den har så hög energi att den kan slå loss elektroner från atomer och skada celler. Man skyddar sig med skärm, avstånd och kort tid.": "3ca30ce239",
  "Nästan. Joniserande strålning har så hög energi att den kan slå loss elektroner från atomer. Fråga dig om strålningen kan skada celler.": "9901844d83",
  "En mobiltelefon skickar radiovågor. Är det joniserande strålning?": "5fed7526c1",
- "Rätt! Mobiltelefon är inte joniserande. Energin är för låg för att slå loss elektroner – den kan värma men inte skada arvsmassan.": "986302e23d",
- "Radongas samlas i en källare. Är det joniserande strålning?": "97b579516c",
- "Rätt! Radon är joniserande strålning. Den har så hög energi att den kan slå loss elektroner från atomer och skada celler. Man skyddar sig med skärm, avstånd och kort tid.": "5002dfb456",
  "En mikrovågsugn värmer mat. Är det joniserande strålning?": "f4f2b6676c",
- "Rätt! Mikrovågsugn är inte joniserande. Energin är för låg för att slå loss elektroner – den kan värma men inte skada arvsmassan.": "5a7ba24295",
  "Gammastrålning kommer från berggrunden. Är det joniserande strålning?": "098219f30b",
- "Rätt! Gammastrålning är joniserande strålning. Den har så hög energi att den kan slå loss elektroner från atomer och skada celler. Man skyddar sig med skärm, avstånd och kort tid.": "d2af1bd1a4",
- "Titta på det kort som pulserar – det är rätt svar.": "2351c5dc64"
+ "Titta på det kort som pulserar – det är rätt svar.": "2351c5dc64",
+ "Rätt! Röntgenstrålning är joniserande. Den har så hög energi att den kan slå loss elektroner från atomer och skada celler. Man skyddar sig med skärm, avstånd och kort tid.": "324fd27399",
+ "Rätt! Strålningen från en mobiltelefon är inte joniserande. Energin är för låg för att slå loss elektroner – strålningen kan värma men inte skada arvsmassan.": "8974533b22",
+ "Radongas i en källare sänder ut strålning. Är det joniserande strålning?": "3db1209a21",
+ "Rätt! Strålningen från radon är joniserande. Den har så hög energi att den kan slå loss elektroner från atomer och skada celler. Man skyddar sig med skärm, avstånd och kort tid.": "bb2b6ea451",
+ "Rätt! Strålningen i en mikrovågsugn är inte joniserande. Energin är för låg för att slå loss elektroner – strålningen kan värma men inte skada arvsmassan.": "1e9d4814d4",
+ "Rätt! Gammastrålning är joniserande. Den har så hög energi att den kan slå loss elektroner från atomer och skada celler. Man skyddar sig med skärm, avstånd och kort tid.": "701d5af6e6"
 };
